@@ -8,15 +8,19 @@ An IPv4 address is a 32-bit number, and a subnet mask splits it into a network p
 
 ## What is inside
 
-- `01-addresses-and-masks.md` the 32-bit address, the subnet mask, and how they pair.
-- `02-cidr-notation.md` the slash prefix and what each length means.
-- `03-network-broadcast-and-hosts.md` the three special roles inside a block.
-- `04-worked-example-192-168-1-0-24.md` a full walk through one subnet.
-- `05-private-ranges-and-splitting.md` RFC 1918 ranges and dividing a block in two.
+- [01-addresses-and-masks.md](01-addresses-and-masks.md) the 32-bit address, the subnet mask, and how they pair.
+- [02-cidr-notation.md](02-cidr-notation.md) the slash prefix and what each length means.
+- [03-network-broadcast-and-hosts.md](03-network-broadcast-and-hosts.md) the three special roles inside a block.
+- [04-worked-example-192-168-1-0-24.md](04-worked-example-192-168-1-0-24.md) a full walk through one subnet.
+- [05-private-ranges-and-splitting.md](05-private-ranges-and-splitting.md) RFC 1918 ranges and dividing a block in two.
 
 ## The stance
 
 This reference treats subnetting as arithmetic on a 32-bit number, not memorization. Learn to find the network and broadcast addresses from a prefix and the rest follows. The math is exact and checkable, so every example here is worked out fully rather than asserted.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
